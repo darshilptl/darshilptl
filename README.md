@@ -1,15 +1,42 @@
-<img src="https://github.com/user-attachments/assets/087eb041-d0cd-477f-b40b-2c2bf75cb167" alt="banner that says Darshil Patel - Designer & Developer">
+### Darshil Patel
 
-I'm a software developer and the founder of CraftlyTech, where I focus on crafting high-performance software that stands out. My goal is to build clean, reliable, and scalable solutions that create real value. At CraftlyTech, I develop and sell pre-built templates designed to accelerate development workflows, and I also write blogs to share what I learn and help others navigate technical topics more easily. I enjoy working across the full stack, primarily with technologies like Next.js, React.js, Node.js, SQL, and MongoDB. I'm always learning and genuinely grateful for the opportunity to build, collaborate, and contribute to the developer community.
+Product Engineer · AI Engineer
 
-##
+---
 
-<a href="https://peerlist.io/darshilpatel"><img align="right" width="60" height="60" src="https://github.com/user-attachments/assets/23959ead-2196-4e42-9393-d6311e581c83"></a>
-<a href="https://x.com/darshilptl03"><img align="right" width="60" height="60" src="https://github.com/user-attachments/assets/551b1b85-9ff0-4ed8-9486-0ee8c6ef6796"></a>
-<a href="https://www.linkedin.com/in/darshil-patel-42307a257"><img align="right" width="60" height="60" src="https://github.com/user-attachments/assets/1355cc1e-bbdd-4406-a9b4-2a9bcec2bec2"></a>
-<a href="https://github.com/darshilptl"><img align="right" width="60" height="60" src="https://github.com/user-attachments/assets/be925434-a07c-4e9f-9a24-d56f937797c8"></a>
+I write code, design systems, and stay on problems until the solution feels obvious in hindsight.
 
-- I build web apps that stand out
-- Tiny solo web dev studio at [CraftlyTech](https://www.craftlytech.com/)
-- Sharing updates on <a href="https://www.linkedin.com/in/darshil-patel-42307a257">LinkedIn</a> 
-- Tech, projects and shitposting at [Twitter](https://x.com/darshilptl03)
+Currently building **[Interflow](https://github.com/darshilptl/interflow)** — the open-source Intercom, for developers who got priced out. And **Root** — an OS-level AI agent that lives on your machine, learns who you are, and works before you ask.
+
+I run **[Oravity](https://oravity.io)** — a product studio that ships production-grade web apps and SaaS to founders and startups at template prices. The core of it is **[Oravity Store](https://store.oravity.io)** — ready-to-deploy products you buy, host, and ship with.
+
+When I'm not shipping product, I'm grinding DSA in Java and writing about AI, design, and what it actually takes to build something real.
+
+---
+
+**What I'm building**
+
+| Project | What it is | Status |
+|---|---|---|
+| [Interflow](https://github.com/darshilptl/interflow) | Open-source Intercom. For developers. | Building |
+| Root | OS-level AI agent. Local. Offline. Yours. | Specced. Parked intentionally. |
+| [Oravity](https://oravity.io) | Product studio for founders who move fast. | Live |
+| [Oravity Store](https://store.oravity.io) | Deploy, don't build. | Live |
+
+---
+
+**Writing**
+
+[The complete AI/ML ecosystem. Build, not just understand.](https://darshilptl.com/writing)
+
+[More Git accounts. One machine. No conflicts.](https://darshilptl.com/writing)
+
+---
+
+**Stack I actually ship with**
+
+Next.js · TypeScript · Tailwind · Supabase · Drizzle · BetterAuth · Turborepo · Polar.sh
+
+---
+
+[Portfolio](https://darshilptl.com) · [Oravity](https://oravity.io) · [Twitter](https://twitter.com/darshilptl) · [LinkedIn](https://linkedin.com/in/darshilptl) · [Peerlist](https://peerlist.io/darshilptl)
