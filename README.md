@@ -1,6 +1,6 @@
 ### Darshil Patel
 
-Product Engineer · AI Engineer
+AI Engineer · Product Engineer
 
 ---
 
