@@ -1,40 +1,25 @@
 ### Darshil Patel
 
-AI Engineer
+AI engineer. I write code, design systems, and stay on problems until the solution feels obvious in hindsight.
 
----
+**Building**
 
-I write code, design systems, and stay on problems until the solution feels obvious in hindsight.
+- **[Root](https://github.com/darshilptl/root)**: an AI agent that lives in your operating system. Offline by default, and the model can never approve its own actions.
+- **[Interwave](https://github.com/darshilptl/interwave)**: an open-source alternative to Intercom.
 
-Currently building **[Interwave](https://github.com/darshilptl/interwave)** — the open-source Intercom, for developers who got priced out. And **Root** — an OS-level AI agent that lives on your machine, learns who you are, and works before you ask.
+**Researching**
 
-I run **[Oravity](https://oravity.io)** — a product studio that ships production-grade web apps and SaaS to founders and startups at template prices. The core of it is **[Oravity Store](https://store.oravity.io)** — ready-to-deploy products you buy, host, and ship with.
+- **[Rootsh](https://github.com/darshilptl/rootsh)**: checks what a coding agent does against what you asked for. My M.Tech dissertation.
 
-When I'm not shipping product, I'm grinding DSA in Java and writing about AI, design, and what it actually takes to build something real.
+**Running**
 
----
-
-**What I'm building**
-
-| Project | What it is | Status |
-|---|---|---|
-| [Interwave](https://github.com/darshilptl/interwave) | Open-source Intercom. For developers. | Building |
-| Root | OS-level AI agent. Local. Offline. Yours. | Building |
-| [Oravity](https://oravity.vercel.app) | Product studio for founders who move fast. | Live |
-| [Oravity Store](https://storeoravity.vercel.app) | Deploy, don't build. | Live |
-
----
+- **[Oravity](https://oravity.vercel.app)**: a one-person studio that takes AI and web products from design to launch.
+- **[Oravity Store](https://storeoravity.vercel.app)**: a storefront for AI apps and SaaS you can deploy yourself. First apps on the way.
 
 **Writing**
 
-[More Git accounts. One machine. No conflicts.](https://darshilpatel.me/writing)
+- [Multiple Git accounts on one machine](https://pateldarshil.me/writing/multiple-git-accounts-one-machine)
 
----
+<sub>TypeScript · Python · Next.js · React · Tailwind CSS · Supabase · Drizzle · Better Auth · Turborepo</sub>
 
-**Stack I actually ship with**
-
-Next.js · TypeScript · Tailwind · Supabase · Drizzle · BetterAuth · Turborepo · Polar.sh
-
----
-
-[Portfolio](https://darshilpatel.me) · [Oravity](https://oravity.vercel.app) · [Twitter](https://twitter.com/darshilverse) · [LinkedIn](https://linkedin.com/in/darshilpatelwork) · [Peerlist](https://peerlist.io/darshilptl)
+[Portfolio](https://pateldarshil.me) · [X](https://x.com/darshilverse) · [LinkedIn](https://www.linkedin.com/in/darshilpatelwork) · [Peerlist](https://peerlist.io/darshilpatel)
