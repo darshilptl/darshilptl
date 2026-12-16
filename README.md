@@ -1,6 +1,6 @@
 ### Darshil Patel
 
-AI Engineer · Product Engineer
+AI Engineer
 
 ---
 
@@ -19,15 +19,13 @@ When I'm not shipping product, I'm grinding DSA in Java and writing about AI, de
 | Project | What it is | Status |
 |---|---|---|
 | [Interwave](https://github.com/darshilptl/interwave) | Open-source Intercom. For developers. | Building |
-| Root | OS-level AI agent. Local. Offline. Yours. | Specced. Parked intentionally. |
-| [Oravity](https://oravity.io) | Product studio for founders who move fast. | Live |
-| [Oravity Store](https://store.oravity.io) | Deploy, don't build. | Live |
+| Root | OS-level AI agent. Local. Offline. Yours. | Building |
+| [Oravity](https://oravity.vercel.app) | Product studio for founders who move fast. | Live |
+| [Oravity Store](https://storeoravity.vercel.app) | Deploy, don't build. | Live |
 
 ---
 
 **Writing**
-
-[The complete AI/ML ecosystem. Build, not just understand.](https://darshilpatel.me/writing)
 
 [More Git accounts. One machine. No conflicts.](https://darshilpatel.me/writing)
 
@@ -39,4 +37,4 @@ Next.js · TypeScript · Tailwind · Supabase · Drizzle · BetterAuth · Turbor
 
 ---
 
-[Portfolio](https://darshilpatel.me) · [Oravity](https://oravity.io) · [Twitter](https://twitter.com/darshilptl) · [LinkedIn](https://linkedin.com/in/darshilptl) · [Peerlist](https://peerlist.io/darshilptl)
+[Portfolio](https://darshilpatel.me) · [Oravity](https://oravity.vercel.app) · [Twitter](https://twitter.com/darshilverse) · [LinkedIn](https://linkedin.com/in/darshilpatelwork) · [Peerlist](https://peerlist.io/darshilptl)
